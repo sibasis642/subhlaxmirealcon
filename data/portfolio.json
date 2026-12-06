@@ -22,5 +22,19 @@
     "duration": "12 Months",
     "sqft": "1,200 sqft",
     "image": "assets/images/portfolio/property_3.png"
+  },
+  {
+    "title": "",
+    "location": "Bankual, Bhubaneswar",
+    "status": "Ongoing",
+    "sqft": "3,595 sqft",
+    "image": "assets/images/portfolio/property_4.png"
+  },
+  {
+    "title": "",
+    "location": "Sundarpada, Bhubaneswar",
+    "status": "Upcoming",
+    "sqft": "1,810 sqft",
+    "image": "assets/images/portfolio/property_5.png"
   }
 ]
